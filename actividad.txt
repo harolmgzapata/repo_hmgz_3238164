@@ -1,0 +1,21 @@
+Hola mundo de git
+
+Actividad 17/02/2026
+
+Crear un repositorio llamado:
+xxxx_ficha3238164
+
+Adicionar un archivo llamado:
+actividad_xxxx_(17-02-2026).txt
+
+Agregar al archivo las siguientes líneas:
+
+Hola Mundo de git
+nombres y apellidos completos
+correo electronico
+numero de la ficha
+nombre del programa
+
+Realizar el commit y tomar los pantallazos de los
+estados del repositorio y las ordenes ejecutadas en
+la terminal de gitBash
